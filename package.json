@@ -1,0 +1,42 @@
+{
+  "name": "fitness-with-shree",
+  "version": "1.0.0",
+  "description": "Full-stack fitness application with personalized training, diet plans, and progress tracking",
+  "main": "index.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "mobile": "cd mobile && npm start",
+    "ios": "cd mobile && npx react-native run-ios",
+    "android": "cd mobile && npx react-native run-android",
+    "install-backend": "npm install",
+    "install-mobile": "cd mobile && npm install",
+    "install-all": "npm run install-backend && npm run install-mobile"
+  },
+  "keywords": ["fitness", "health", "mobile-app", "workout", "diet"],
+  "author": "Fitness with Shree",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "multer": "^1.4.5-lts.1",
+    "cloudinary": "^1.40.0",
+    "socket.io": "^4.7.2",
+    "firebase-admin": "^11.10.1",
+    "node-cron": "^3.0.2",
+    "express-rate-limit": "^6.10.0",
+    "helmet": "^7.0.0",
+    "compression": "^1.7.4",
+    "morgan": "^1.10.0",
+    "joi": "^17.9.2",
+    "openai": "^4.5.0",
+    "axios": "^1.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

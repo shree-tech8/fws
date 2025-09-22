@@ -1,0 +1,51 @@
+# =====================================
+# Fitness with Shree - Environment Configuration
+# Copy this file to backend/.env and update values
+# =====================================
+
+# Database Configuration
+MONGODB_URI=mongodb://localhost:27017/fitness-with-shree
+# For MongoDB Atlas: mongodb+srv://username:password@cluster.mongodb.net/fitness-with-shree
+
+# Server Configuration
+PORT=3000
+NODE_ENV=development
+
+# JWT Configuration
+JWT_SECRET=fitness_with_shree_super_secret_jwt_key_change_this_in_production
+
+# Firebase Configuration (for Push Notifications)
+# Get these from Firebase Console > Project Settings > Service Accounts
+FIREBASE_PROJECT_ID=your_firebase_project_id
+FIREBASE_PRIVATE_KEY_ID=your_firebase_private_key_id
+FIREBASE_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----\nyour_firebase_private_key\n-----END PRIVATE KEY-----\n"
+FIREBASE_CLIENT_EMAIL=firebase-adminsdk-xxxxx@your_project.iam.gserviceaccount.com
+FIREBASE_CLIENT_ID=your_firebase_client_id
+FIREBASE_AUTH_URI=https://accounts.google.com/o/oauth2/auth
+FIREBASE_TOKEN_URI=https://oauth2.googleapis.com/token
+
+# Cloudinary Configuration (for Image/Video Uploads)
+# Get these from Cloudinary Dashboard
+CLOUDINARY_CLOUD_NAME=your_cloudinary_cloud_name
+CLOUDINARY_API_KEY=your_cloudinary_api_key
+CLOUDINARY_API_SECRET=your_cloudinary_api_secret
+
+# OpenAI Configuration (for AI Chatbot)
+# Get from OpenAI Platform
+OPENAI_API_KEY=sk-your_openai_api_key
+
+# Email Configuration (Optional - for email notifications)
+EMAIL_HOST=smtp.gmail.com
+EMAIL_PORT=587
+EMAIL_USER=your_email@gmail.com
+EMAIL_PASS=your_app_password
+
+# Google OAuth Configuration (Optional)
+GOOGLE_CLIENT_ID=your_google_client_id.apps.googleusercontent.com
+GOOGLE_CLIENT_SECRET=your_google_client_secret
+
+# Apple OAuth Configuration (Optional)
+APPLE_CLIENT_ID=your_apple_client_id
+APPLE_TEAM_ID=your_apple_team_id
+APPLE_KEY_ID=your_apple_key_id
+APPLE_PRIVATE_KEY=your_apple_private_key
